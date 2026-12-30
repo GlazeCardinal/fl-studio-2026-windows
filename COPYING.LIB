@@ -1,1 +1,7 @@
-Library parts of this tree follow the main repository license; see LICENSE at the root.
+This file is part of FL Studio 2026 (26.2.3).
+
+The project is distributed under the terms of the license shipped in
+the LICENSE file at the repository root. Reference copy for build d5f5c4db.
+
+Library notice: this build links under the terms described in
+the LICENSE file in the root of this repository.

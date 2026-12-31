@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_fl-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_fl-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 FL Studio 2026 is Image-Line's digital audio workstation for Windows. The current build is 26.2.3, listed on the vendor page as updated on 21 December 2026, and the installer is one file that carries both the trial and the full version. It runs on Windows 10 and later, and the same project format opens on macOS 10.15 or newer. The 2026 release rebuilds the FLEX instrument, adds project backup to the cloud and brings Gopher, an in-app assistant that walks through the manual and helps with settings.
@@ -25,7 +25,7 @@ The workflow is the part that makes FL Studio distinct. Sounds sit in the Channe
 ![FL Studio Mixer with the master track, insert channels and effect slots](screenshots/fl-studio-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_fl-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_fl-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -134,7 +134,7 @@ Use the download button on this page — it opens the FL Studio 2026 26.2.3 offl
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_fl-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_fl-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
